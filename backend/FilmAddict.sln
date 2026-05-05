@@ -1,0 +1,28 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilmAddict.API", "src\FilmAddict.API\FilmAddict.API.csproj", "{F8C7C7B0-2B8C-4B3F-9B1A-9B7A9E6C8A2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilmAddict.Application", "src\FilmAddict.Application\FilmAddict.Application.csproj", "{7A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilmAddict.Infrastructure", "src\FilmAddict.Infrastructure\FilmAddict.Infrastructure.csproj", "{6A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilmAddict.Domain", "src\FilmAddict.Domain\FilmAddict.Domain.csproj", "{5A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8C7C7B0-2B8C-4B3F-9B1A-9B7A9E6C8A2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8C7C7B0-2B8C-4B3F-9B1A-9B7A9E6C8A2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A8C7C7B-2B8C-4B3F-9B1A-9B7A9E6C8A30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

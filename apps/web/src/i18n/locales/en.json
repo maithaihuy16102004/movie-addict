@@ -1,0 +1,27 @@
+{
+    "common": {
+        "home": "HOME",
+        "movies": "MOVIES",
+        "search": "SEARCH",
+        "watchlist": "WATCHLIST",
+        "dashboard": "DASHBOARD",
+        "login": "LOGIN",
+        "logout": "LOGOUT",
+        "loading": "LOADING...",
+        "error": "AN ERROR OCCURRED",
+        "view_all": "VIEW ALL"
+    },
+    "hero": {
+        "tagline": "EVERY FRAME TELLS A STORY",
+        "watch_now": "WATCH NOW",
+        "trailer": "TRAILER"
+    },
+    "search": {
+        "placeholder": "SEARCH MOVIES...",
+        "ai_searching": "AI SEARCHING...",
+        "results_found": "{{count}} RESULTS FOUND"
+    },
+    "footer": {
+        "copy": "© 2024 FilmAddict. All rights reserved."
+    }
+}

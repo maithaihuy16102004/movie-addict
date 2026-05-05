@@ -1,0 +1,27 @@
+{
+    "common": {
+        "home": "TRANG CHỦ",
+        "movies": "PHIM",
+        "search": "TÌM KIẾM",
+        "watchlist": "DANH SÁCH",
+        "dashboard": "THỐNG KÊ",
+        "login": "ĐĂNG NHẬP",
+        "logout": "ĐĂNG XUẤT",
+        "loading": "ĐANG TẢI...",
+        "error": "CÓ LỖI XẢY RA",
+        "view_all": "XEM TẤT CẢ"
+    },
+    "hero": {
+        "tagline": "MỖI KHUNG HÌNH LÀ MỘT CÂU CHUYỆN",
+        "watch_now": "XEM NGAY",
+        "trailer": "XEM TRAILER"
+    },
+    "search": {
+        "placeholder": "TÌM KIẾM PHIM...",
+        "ai_searching": "AI ĐANG TÌM KIẾM...",
+        "results_found": "TÌM THẤY {{count}} KẾT QUẢ"
+    },
+    "footer": {
+        "copy": "© 2024 FilmAddict. Bảo lưu mọi quyền."
+    }
+}

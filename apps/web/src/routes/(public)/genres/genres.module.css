@@ -1,0 +1,62 @@
+.grid {
+    display: grid;
+    gap: var(--spacing-md);
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: auto;
+}
+
+/* Featured genre spans 2 rows on larger screens */
+.featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* Tablet: 3 columns */
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+}
+
+/* Desktop: 4 columns, asymmetric layout */
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-lg);
+    }
+
+    .featured {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    /* Break symmetry: make every 3rd item span 2 columns */
+    .grid> :nth-child(4n + 3) {
+        grid-column: span 2;
+    }
+}
+
+/* Large desktop: maintain 4 columns */
+@media (min-width: 1440px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Mobile 375px: ensure 2 columns, touch targets 44x44px */
+@media (max-width: 375px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-sm);
+    }
+
+    .featured {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+}

@@ -1,0 +1,366 @@
+/* ─── About Page Styles ──────────────────────────────────────── */
+
+/* Hero Section */
+.about-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-2xl) var(--spacing-lg);
+    overflow: hidden;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(200, 169, 110, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.about-hero-content {
+    position: relative;
+    text-align: center;
+    max-width: 900px;
+    z-index: 1;
+}
+
+.about-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(56px, 10vw, 120px);
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-md);
+}
+
+.about-hero-title span {
+    display: block;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-text) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.about-hero-tagline {
+    font-family: var(--font-display);
+    font-size: clamp(18px, 3vw, 28px);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--color-accent);
+    letter-spacing: 0.05em;
+    margin-bottom: var(--spacing-xl);
+}
+
+.about-hero-desc {
+    font-family: var(--font-body);
+    font-size: clamp(14px, 1.5vw, 18px);
+    font-weight: 300;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Mission Section */
+.mission-section {
+    padding: var(--spacing-2xl) var(--spacing-lg);
+    background: var(--color-surface);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mission-card {
+    padding: var(--spacing-xl) var(--spacing-lg);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-medium), transform var(--transition-medium);
+}
+
+.mission-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-4px);
+}
+
+.mission-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-accent);
+    background: rgba(200, 169, 110, 0.1);
+    border-radius: var(--radius-sm);
+}
+
+.mission-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.mission-card-title {
+    font-family: var(--font-ui);
+    font-size: 18px;
+    letter-spacing: 0.1em;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-md);
+}
+
+.mission-card-desc {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+/* Features Section */
+.features-section {
+    padding: var(--spacing-2xl) var(--spacing-lg);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    display: flex;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-medium);
+}
+
+.feature-item:hover {
+    border-color: var(--color-accent);
+}
+
+.feature-number {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    color: var(--color-accent);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.feature-content {
+    flex: 1;
+}
+
+.feature-title {
+    font-family: var(--font-ui);
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+}
+
+.feature-desc {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+/* Stats Section */
+.stats-section {
+    padding: var(--spacing-2xl) var(--spacing-lg);
+    background: var(--color-surface);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.stat-item {
+    padding: var(--spacing-lg);
+}
+
+.stat-number {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 600;
+    color: var(--color-accent);
+    line-height: 1;
+    margin-bottom: var(--spacing-sm);
+}
+
+.stat-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+}
+
+/* CTA Section */
+.cta-section {
+    padding: var(--spacing-2xl) var(--spacing-lg);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(232, 52, 10, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 300;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-md);
+    line-height: 1.2;
+}
+
+.cta-desc {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.8;
+}
+
+.cta-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Section Label & Title (reuse from global) */
+.about-section-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    margin-bottom: var(--spacing-sm);
+}
+
+.about-section-title {
+    font-family: var(--font-ui);
+    font-size: clamp(28px, 4vw, 42px);
+    letter-spacing: 0.08em;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Divider */
+.about-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--color-accent);
+    margin: var(--spacing-xl) auto;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .mission-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 80vh;
+        padding: var(--spacing-xl) var(--spacing-md);
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-lg);
+    }
+
+    .feature-item {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .cta-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-actions a {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 375px) {
+    .about-hero {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .mission-section,
+    .features-section,
+    .stats-section,
+    .cta-section {
+        padding: var(--spacing-xl) var(--spacing-md);
+    }
+
+    .mission-card {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-md);
+    }
+}
